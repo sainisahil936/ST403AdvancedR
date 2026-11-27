@@ -29,9 +29,9 @@ fit$par #B0, B1, B2, B3, sd
 
 
 ##Q4
-We want to find the parameter values that maximise the likelihood, the function 
-optim() minimises a function. Minimising negative log-likelihood gets same 
-result as maximising the log-likelihood so we acheive it this way.
+#We want to find the parameter values that maximise the likelihood, the function 
+#optim() minimises a function. Minimising negative log-likelihood gets same 
+#result as maximising the log-likelihood so we acheive it this way.
 
 ##Q5
 X <- cbind(1, df$x1, df$x2, df$x3)
@@ -51,9 +51,9 @@ sqrt(RSS / nrow(df))
 
 ##Q7
 
-They are both close because both methods use same least squares matrix equation. 
-The difference occurs when sd is being estimated because max likelihood divides 
-RSS by total observations. And the other one divides by residual degrees of freedom.
+#They are both close because both methods use same least squares matrix equation. 
+#The difference occurs when sd is being estimated because max likelihood divides 
+#RSS by total observations. And the other one divides by residual degrees of freedom.
 
 ##Q8
 fit <- optim(par = start, fn = nll_lm, data = df,
